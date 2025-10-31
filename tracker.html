@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Episode Progress Tracker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .tracker {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .episode-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .episode {
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    }
+
+    .episode input[type="checkbox"] {
+      margin-right: 8px;
+      transform: scale(1.2);
+    }
+
+    .episode.watched {
+      background: #d1f0d1;
+      text-decoration: line-through;
+    }
+
+    .legend {
+      margin-top: 30px;
+      font-size: 14px;
+      text-align: center;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="tracker">
+    <h2>Episode Progress Tracker</h2>
+
+    <div class="episode-list">
+      <label class="episode"><input type="checkbox"> Episode 1</label>
+      <label class="episode"><input type="checkbox"> Episode 2</label>
+      <label class="episode"><input type="checkbox"> Episode 3</label>
+      <label class="episode"><input type="checkbox"> Episode 4</label>
+      <label class="episode"><input type="checkbox"> Episode 5</label>
+      <label class="episode"><input type="checkbox"> Episode 6</label>
+      <label class="episode"><input type="checkbox"> Episode 7</label>
+      <label class="episode"><input type="checkbox"> Episode 8</label>
+      <label class="episode"><input type="checkbox"> Episode 9</label>
+      <label class="episode"><input type="checkbox"> Episode 10</label>
+    </div>
+
+    <div class="legend">
+      Check episodes as you watch them. Watched episodes will be visually marked.
+    </div>
+  </div>
+</body>
+</html>
